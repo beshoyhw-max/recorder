@@ -1,0 +1,6 @@
+@echo off
+echo Installing PySide6...
+pip install PySide6 -q
+echo Starting Camera Recorder...
+python recorder_qt.py
+pause
